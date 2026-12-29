@@ -1,9 +1,8 @@
 # 🥌 Button & Brush — Curling
 
-[![Play](https://img.shields.io/badge/play-in%20browser-0f766e)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)](#run-it)
-[![make.fun](https://img.shields.io/badge/make.fun-best--curling--game-f59e0b)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/7tomars/button-and-brush-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/7tomars/button-and-brush-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 A complete four-end curling match against a computer skip, played from above
 on one pebbled sheet. You throw teal, the computer throws amber. Draw around
