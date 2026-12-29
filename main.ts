@@ -25,8 +25,9 @@ const caps: DossierCaps = {
   game_path_max_bytes: 1000,
 };
 try {
-  writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('dossier written to', join(out, 'dossier.json'));
+  const dossier = buildDossier(out, caps);
+  writeFileSync(join(out, 'dossier.json'), dossier);
+  console.log(`dossier written to ${join(out, 'dossier.json')} (${dossier.length} bytes)`);
 } catch (err) {
   if (err instanceof DossierError) console.error('dossier refused:', err.message);
   process.exitCode = 1;
